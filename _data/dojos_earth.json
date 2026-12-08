@@ -13200,6 +13200,16 @@
     "id": "f41c942f-fa27-4b24-88fc-5116c339fe5a"
   },
   {
+    "brand": "CODE_CLUB",
+    "name": "Coder Dojo八重瀬",
+    "latitude": 26.1506746,
+    "longitude": 127.7143578,
+    "countryCode": "JP",
+    "status": "RUNNING_SESSIONS",
+    "urlSlug": null,
+    "id": "f45dac0b-f8e7-4d83-98d3-172970312ee9"
+  },
+  {
     "brand": "CODERDOJO",
     "name": "Durgapur @ Shree Shiv Burn Hindi F.P. School",
     "latitude": 23.5049496,
