@@ -1520,6 +1520,14 @@
     "status": "RUNNING_SESSIONS"
   },
   {
+    "global_club_id": "f45dac0b-f8e7-4d83-98d3-172970312ee9",
+    "name_japan": "八重瀬",
+    "name_earth": "Coder Dojo八重瀬",
+    "countryCode": "JP",
+    "urlSlug": null,
+    "status": "RUNNING_SESSIONS"
+  },
+  {
     "global_club_id": "f472598c-b12a-4d40-8012-ecca335f437a",
     "name_japan": "古河",
     "name_earth": "Koga, Ibaraki",
