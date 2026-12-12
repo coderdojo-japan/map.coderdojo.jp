@@ -3741,16 +3741,6 @@
   },
   {
     "brand": "CODERDOJO",
-    "name": "戸田公園",
-    "latitude": 35.810941,
-    "longitude": 139.68245690000003,
-    "countryCode": "JP",
-    "status": "RUNNING_SESSIONS",
-    "urlSlug": "jp/toda-saitama/hu4-tian2-gong1-yuan2",
-    "id": "48dad885-33d5-441d-960e-d5cb860ccbb8"
-  },
-  {
-    "brand": "CODERDOJO",
     "name": "Maassluis @ Bieb Maassluis",
     "latitude": 51.9290069,
     "longitude": 4.2374092999999675,

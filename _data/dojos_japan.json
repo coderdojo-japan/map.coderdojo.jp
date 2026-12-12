@@ -2918,11 +2918,11 @@
     "logo": "https://coderdojo.jp/img/dojos/default.webp",
     "order": "112241",
     "counter": 1,
-    "is_active": true,
+    "is_active": false,
     "prefecture": "埼玉",
     "created_at": "2019-10-07T00:00:00.000+09:00",
     "description": "戸田市で毎月開催",
-    "inactivated_at": null,
+    "inactivated_at": "2026-08-01T00:00:00.000+09:00",
     "global_club_id": "48dad885-33d5-441d-960e-d5cb860ccbb8"
   },
   {
